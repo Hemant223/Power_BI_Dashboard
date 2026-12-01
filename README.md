@@ -45,7 +45,7 @@ This project contains 6 dashboard pages:
 ## Project File
 The Power BI project file is available in this repository:
 
-`iocl.pbix`
+[Download Power BI Dashboard](iocl.pbix)
 
 Download the file and open it using Microsoft Power BI Desktop.
 
